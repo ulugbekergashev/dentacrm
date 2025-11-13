@@ -1,0 +1,387 @@
+{
+  "users": [
+    {
+      "id": "user-superadmin",
+      "username": "superadmin@dentacrm.com",
+      "fullName": "Super Admin",
+      "role": "superadmin",
+      "phone": "+998901234567",
+      "avatar": "",
+      "passwordHash": "$2a$10$z22oQ22x8go9bb7g5/MHYug39j9e79qZ1El6/NS3m96HYmxAghz2K"
+    },
+    {
+      "id": "user-admin-a",
+      "username": "admin@nurstom.com",
+      "fullName": "Alisher Valiev",
+      "role": "admin",
+      "phone": "+998911112233",
+      "avatar": "",
+      "clinicId": "clinic-a",
+      "passwordHash": "$2a$10$r851SgpHK1SPlk8nVXmIkOR91MLceVP81IGcmB6tzH4AvkvdvleJ."
+    },
+    {
+      "id": "user-doctor-a1",
+      "username": "kamola@nurstom.com",
+      "fullName": "Kamola Akramova",
+      "role": "doctor",
+      "phone": "+998912223344",
+      "avatar": "",
+      "clinicId": "clinic-a",
+      "passwordHash": "$2a$10$J.hUFxKTBzy6XaeaVrwWZeNnmIIYrODZ3GlTbfQdwzq8KcXvnLVUa"
+    },
+    {
+      "id": "user-doctor-a2",
+      "username": "rustam@nurstom.com",
+      "fullName": "Rustam Karimov",
+      "role": "doctor",
+      "phone": "+998913334455",
+      "avatar": "",
+      "clinicId": "clinic-a",
+      "passwordHash": "$2a$10$6RRqs23ZJ.Q7gDMhEbwBJet48iH3KVXgvBh5L0neAc588L//vdVnO"
+    },
+    {
+      "id": "user-admin-b",
+      "username": "admin@shifodent.com",
+      "fullName": "Dilnoza Saidova",
+      "role": "admin",
+      "phone": "+998931234567",
+      "avatar": "",
+      "clinicId": "clinic-b",
+      "passwordHash": "$2a$10$6Rr1MZmNeNkZ04/LqSDsVO79W3bNFHTChP77iPYBTe9rJE3FF9CF6"
+    },
+    {
+      "id": "user-doctor-b1",
+      "username": "bahodir@shifodent.com",
+      "fullName": "Bahodir Yusupov",
+      "role": "doctor",
+      "phone": "+998932345678",
+      "avatar": "",
+      "clinicId": "clinic-b",
+      "passwordHash": "$2a$10$iM6NLF8j6tbr7v3mKLwd8eUD2vhpWoXq5GmK6b7alaxyK7jOHVERi"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "clinic-a",
+      "name": "Nur Stom",
+      "status": "active",
+      "createdAt": "2025-07-16T04:44:55.037Z",
+      "subscription": {
+        "status": "active",
+        "plan": "premium",
+        "nextPaymentDate": "2025-11-28"
+      }
+    },
+    {
+      "id": "clinic-b",
+      "name": "Shifo Dent",
+      "status": "active",
+      "createdAt": "2025-10-14T04:44:55.041Z",
+      "subscription": {
+        "status": "trial",
+        "plan": "bepul",
+        "nextPaymentDate": "2025-11-18"
+      }
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC-1",
+      "userId": "user-doctor-a1",
+      "clinicId": "clinic-a",
+      "fullName": "Kamola Akramova",
+      "specialty": "Terapevt",
+      "phone": "+998912223344",
+      "workDays": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ],
+      "workHours": "09:00-18:00",
+      "status": "active"
+    },
+    {
+      "id": "DOC-2",
+      "userId": "user-doctor-a2",
+      "clinicId": "clinic-a",
+      "fullName": "Rustam Karimov",
+      "specialty": "Ortodont",
+      "phone": "+998913334455",
+      "workDays": [
+        "Tue",
+        "Thu",
+        "Sat"
+      ],
+      "workHours": "09:00-18:00",
+      "status": "active"
+    },
+    {
+      "id": "DOC-3",
+      "userId": "user-doctor-b1",
+      "clinicId": "clinic-b",
+      "fullName": "Bahodir Yusupov",
+      "specialty": "Jarroh",
+      "phone": "+998932345678",
+      "workDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "workHours": "10:00-19:00",
+      "status": "active"
+    }
+  ],
+  "patients": [
+    {
+      "id": "PAT-40df",
+      "clinicId": "clinic-a",
+      "createdAt": "2025-11-13T08:23:52.666Z",
+      "dentalChart": {},
+      "fullName": "er",
+      "birthDate": "2025-10-31",
+      "phone": "+9984535353wer",
+      "secondaryPhone": "fs",
+      "address": "sdf",
+      "allergies": "",
+      "diseases": "",
+      "medications": "",
+      "notes": ""
+    },
+    {
+      "id": "PAT-001",
+      "clinicId": "clinic-a",
+      "fullName": "Aziz Olimov",
+      "birthDate": "1990-05-15",
+      "phone": "+998991234501",
+      "address": "Toshkent, Yunusobod",
+      "createdAt": "2025-09-24T04:44:55.041Z",
+      "dentalChart": {
+        "16": {
+          "status": "caries"
+        },
+        "26": {
+          "status": "filling"
+        }
+      }
+    },
+    {
+      "id": "PAT-002",
+      "clinicId": "clinic-a",
+      "fullName": "Gulnora Ismoilova",
+      "birthDate": "1985-11-20",
+      "phone": "+998991234502",
+      "address": "Toshkent, Chilonzor",
+      "allergies": "Penitsillin",
+      "createdAt": "2025-08-05T04:44:55.041Z",
+      "dentalChart": {
+        "46": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "id": "PAT-003",
+      "clinicId": "clinic-b",
+      "fullName": "Sanjar Tursunov",
+      "birthDate": "2001-01-10",
+      "phone": "+998991234503",
+      "address": "Samarqand",
+      "createdAt": "2025-10-24T04:44:55.041Z",
+      "dentalChart": {}
+    }
+  ],
+  "appointments": [
+    {
+      "id": "APP-001",
+      "clinicId": "clinic-a",
+      "patientId": "PAT-001",
+      "patientName": "Aziz Olimov",
+      "doctorId": "DOC-1",
+      "doctorName": "Kamola Akramova",
+      "date": "2025-11-15",
+      "time": "10:00",
+      "duration": 30,
+      "type": "Ko'rik",
+      "status": "pending",
+      "notes": "Tish toshlari bor"
+    },
+    {
+      "id": "APP-002",
+      "clinicId": "clinic-a",
+      "patientId": "PAT-002",
+      "patientName": "Gulnora Ismoilova",
+      "doctorId": "DOC-2",
+      "doctorName": "Rustam Karimov",
+      "date": "2025-11-16",
+      "time": "14:30",
+      "duration": 60,
+      "type": "Protez",
+      "status": "confirmed"
+    },
+    {
+      "id": "APP-003",
+      "clinicId": "clinic-b",
+      "patientId": "PAT-003",
+      "patientName": "Sanjar Tursunov",
+      "doctorId": "DOC-3",
+      "doctorName": "Bahodir Yusupov",
+      "date": "2025-11-12T04:44:55.041Z",
+      "time": "11:00",
+      "duration": 45,
+      "type": "Davolash",
+      "status": "completed"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "TRT-001",
+      "clinicId": "clinic-a",
+      "patientId": "PAT-001",
+      "appointmentId": "APP-PREV-1",
+      "doctorId": "DOC-1",
+      "date": "2025-11-03T04:44:55.041Z",
+      "description": "26-tish, plomba",
+      "teeth": [
+        "26"
+      ],
+      "amount": 350000,
+      "paid": 350000,
+      "paymentMethod": "card"
+    },
+    {
+      "id": "TRT-002",
+      "clinicId": "clinic-a",
+      "patientId": "PAT-002",
+      "appointmentId": "APP-PREV-2",
+      "doctorId": "DOC-2",
+      "date": "2025-10-14T04:44:55.041Z",
+      "description": "Konsultatsiya va reja",
+      "teeth": [],
+      "amount": 150000,
+      "paid": 0,
+      "paymentMethod": "cash"
+    },
+    {
+      "id": "TRT-003",
+      "clinicId": "clinic-b",
+      "patientId": "PAT-003",
+      "appointmentId": "APP-003",
+      "doctorId": "DOC-3",
+      "date": "2025-11-12T04:44:55.041Z",
+      "description": "Karies davolash",
+      "teeth": [
+        "36"
+      ],
+      "amount": 400000,
+      "paid": 400000,
+      "paymentMethod": "cash"
+    }
+  ],
+  "clinicInfos": {
+    "clinic-a": {
+      "name": "Nur Stom",
+      "address": "Toshkent, A.Temur ko'chasi, 100",
+      "phone": "+998712345678",
+      "workHours": {
+        "start": "09:00",
+        "end": "19:00"
+      },
+      "logo": ""
+    },
+    "clinic-b": {
+      "name": "Shifo Dent",
+      "address": "Samarqand, Registon maydoni",
+      "phone": "+998662345678",
+      "workHours": {
+        "start": "08:30",
+        "end": "20:00"
+      },
+      "logo": ""
+    }
+  },
+  "services": [
+    {
+      "id": "SER-A1",
+      "name": "Konsultatsiya",
+      "price": 100000,
+      "duration": 30
+    },
+    {
+      "id": "SER-A2",
+      "name": "Plomba qo'yish",
+      "price": 350000,
+      "duration": 60
+    },
+    {
+      "id": "SER-A3",
+      "name": "Tish tozalash",
+      "price": 400000,
+      "duration": 45
+    },
+    {
+      "id": "SER-B1",
+      "name": "Konsultatsiya",
+      "price": 80000,
+      "duration": 20
+    },
+    {
+      "id": "SER-B2",
+      "name": "Karies davolash",
+      "price": 300000,
+      "duration": 50
+    }
+  ],
+  "clinicPayments": [
+    {
+      "id": "PAY-01",
+      "clinicId": "clinic-a",
+      "clinicName": "Nur Stom",
+      "amount": 800000,
+      "paymentDate": "2025-10-29T04:44:55.041Z",
+      "plan": "premium",
+      "status": "paid"
+    }
+  ],
+  "subscriptionHistory": [
+    {
+      "id": "HIST-01",
+      "clinicId": "clinic-a",
+      "date": "2025-10-29T04:44:55.041Z",
+      "description": "Tarif 'Premium' ga o'zgartirildi va to'lov qilindi."
+    },
+    {
+      "id": "HIST-02",
+      "clinicId": "clinic-a",
+      "date": "2025-07-16T04:44:55.041Z",
+      "description": "Klinika ro'yxatdan o'tdi."
+    },
+    {
+      "id": "HIST-03",
+      "clinicId": "clinic-b",
+      "date": "2025-10-14T04:44:55.041Z",
+      "description": "Klinika ro'yxatdan o'tdi (Bepul sinov)."
+    }
+  ],
+  "messageTemplates": [
+    {
+      "id": "TPL-01",
+      "title": "Uchrashuv haqida eslatma",
+      "category": "Eslatma",
+      "content": "Hurmatli [BEMOR_ISMI], sizni [SANA] kuni soat [VAQT]da Nur Stom klinikasida kutamiz. Kelishingizdan 15 daqiqa oldin kelishingizni so'raymiz."
+    },
+    {
+      "id": "TPL-02",
+      "title": "Qarzdorlik haqida xabar",
+      "category": "To'lov",
+      "content": "Hurmatli [BEMOR_ISMI], Nur Stom klinikasidagi xizmatlar uchun [SUMMA] miqdorida qarzingiz mavjudligini eslatib o'tamiz. Iltimos, yaqin kunlarda to'lovni amalga oshiring."
+    },
+    {
+      "id": "TPL-03",
+      "title": "Tug'ilgan kun tabrigi",
+      "category": "Tabrik",
+      "content": "Hurmatli [BEMOR_ISMI]! Nur Stom jamoasi nomidan sizni tug'ilgan kuningiz bilan tabriklaymiz! Sizga sog'lik va baxt tilaymiz. Shu munosabat bilan sizga keyingi davolash uchun 10% chegirma taqdim etamiz."
+    }
+  ]
+}
